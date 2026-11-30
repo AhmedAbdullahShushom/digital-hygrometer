@@ -1,6 +1,6 @@
 # Psychrometric Hygrometer with SSD1306 OLED
 
-A digital wet-bulb and dry-bulb hygrometer that reads two **DS18B20** temperature sensors, calculates temperature depression and relative humidity (RH), and displays the readings on a **128×64 SSD1306 OLED** display[cite: 1, 2]. Simulated and verified in Wokwi[cite: 1, 2].
+A digital wet-bulb and dry-bulb hygrometer that reads two **DS18B20** temperature sensors, calculates temperature depression and relative humidity (RH), and displays the readings on a **128×64 SSD1306 OLED** display[cite: 1, 2]. Using Arduino Nano as the microcontroller (MCU) Simulated and verified in Wokwi[cite: 1, 2].
 
 ## Simulation Preview
 
