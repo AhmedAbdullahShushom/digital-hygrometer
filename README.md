@@ -4,7 +4,7 @@ A digital wet-bulb and dry-bulb hygrometer that reads two **DS18B20** temperatur
 
 ## Simulation Preview
 
-![Wokwi Simulation](hygrometer-working.jpg) https://wokwi.com/projects/438218016346920961
+![Wokwi Simulation]([hygrometer-working.jpg](https://wokwi.com/projects/438218016346920961)) 
 
 ## How It Works
 
